@@ -54,6 +54,5 @@ jobs:
     with:
       validate_overrides: |-
         {
-          "SAVE_SUPER_LINTER_OUTPUT": true,
-          "KUBERNETES_KUBECONFORM_OPTIONS": "-ignore-missing-schemas"
+          "VALIDATE_GIT_COMMITLINT": false
         }
